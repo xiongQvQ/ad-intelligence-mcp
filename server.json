@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xiongQvQ/ad-intelligence-fleet",
+  "title": "B2B Ad & Marketing Intelligence Fleet MCP",
+  "description": "LinkedIn Ad Library spy, website ad pixels, MarTech/DNS SaaS stack, contacts & GEO audit via MCP.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/xiongQvQ/ad-intelligence-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ad-intelligence-x402-api.xiongbojian007.workers.dev/mcp"
+    }
+  ]
+}
